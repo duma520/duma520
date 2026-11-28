@@ -57,7 +57,7 @@
 | **[Mahjong_Calculator_WeChat](https://github.com/duma520/Mahjong_Calculator_WeChat)** | 国标麻将算番器的小程序版：牌桌上点几下就出这手牌值多少番、够不够 8 分起和、还差哪些牌能听（13 张时把所有听牌连番数一起列出），81 番种可查，横竖屏自适应，完全离线不联网。 |
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/duma520/Mahjong_Calculator_WeChat/main/docs/qr/miniprogram-code-430.jpg" alt="国标算番器 微信小程序码" width="170">
+  <img src="assets/miniprogram-code-430.jpg" alt="国标算番器 微信小程序码" width="170">
   <br>
   <sub>手机扫这个码直接打开「国标算番器」（小程序码永久有效）。<br>若扫码提示<b>「该小程序未发布」</b>，说明还没走完微信审核与发布流程，此时请进仓库按三步自行导入运行。</sub>
 </p>
