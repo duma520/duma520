@@ -71,7 +71,7 @@
 | **[Mouse_Click_Simulator](https://github.com/duma520/Mouse_Click_Simulator)** | 高级鼠标点击模拟器：模拟鼠标点击、移动和键盘操作，适用于自动化测试、游戏辅助与办公重复任务。 |
 | **[MouseSimulatorMove](https://github.com/duma520/MouseSimulatorMove)** | 鼠标抖动模拟器：定时微小幅度移动鼠标并复位，模拟用户活动、防止系统休眠。 |
 | **[Program_Launcher](https://github.com/duma520/Program_Launcher)** | 程序启动器：分组管理应用、文档与文件夹，支持快捷搜索与批量操作。 |
-| **[SimpleTimer](https://github.com/duma520/SimpleTimer)** | 多功能计时器：正计时、倒计时与预设时间管理，适合工作计时与学习专注。 |
+| **[SimpleTimer](https://github.com/duma520/SimpleTimer)** | 多功能计时器：正计时、倒计时与预设时间管理，可另开纯时间显示窗口缩放/全屏/最大化；带 Web 上墙，盒子或手机浏览器打开 `http://本机IP:8630/wall` 就是一块大屏时钟（全屏、防烧屏、进度条）；支持连 NTP 校时。工作计时、学习专注、会议控场时用。 |
 | **[Schedule_Manager](https://github.com/duma520/Schedule_Manager)** | 排班表管理系统：日历 + 列表双视图，适用于医院、工厂、餐厅、零售等排班场景。 |
 | **[IntervalTracker](https://github.com/duma520/IntervalTracker)** | 间隔追踪器：记录什么时间做了什么，自动计算两次记录的时间间隔，用间隔洞察规律。 |
 | **[KeyForge](https://github.com/duma520/KeyForge)** | 后台按键测试工具：向已最小化或后台运行的窗口发送按键，不干扰当前鼠标键盘操作。 |
