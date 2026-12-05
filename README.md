@@ -54,7 +54,7 @@
 
 | 项目 | 一句话价值 |
 |---|---|
-| **[Mahjong_Calculator_WeChat](https://github.com/duma520/Mahjong_Calculator_WeChat)** | 国标麻将算番器的小程序版：牌桌上点几下就出这手牌值多少番、够不够 8 分起和、还差哪些牌能听（13 张时把所有听牌连番数一起列出，点一下听牌直接当和了这张）。81 番种可查，四区马卡龙配色，平板横屏更好用，完全离线不联网。 |
+| **[Mahjong_Calculator_WeChat](https://github.com/duma520/Mahjong_Calculator_WeChat)** | 国标麻将算番器的小程序版：牌桌上点几下就出这手牌值多少番、够不够 8 分起和、还差哪些牌能听（13 张时把所有听牌连番数一起列出，点一下听牌直接当和了这张）。算完还会念「合计 N 番」（14 段本地录音，离线）；牌池右上角角标标出每张牌算作立牌/和张/吃/碰/明杠/暗杠，6 色区分。81 番种可查，平板横屏更好用，完全离线不联网。 |
 
 <p align="center">
   <img src="assets/miniprogram-code-430.jpg" alt="国标算番器 微信小程序码" width="170">
