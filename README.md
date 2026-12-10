@@ -119,7 +119,6 @@
 | **[Check_ble_name_change](https://github.com/duma520/Check_ble_name_change)** | BLE 设备改名检测：持续监听指定的蓝牙设备，一旦广播名称发生变化就记录前后对比与时间戳。用来验证固件改名流程是否生效、确认设备有没有被别人重新配对或篡改广播。命令行运行，依赖 bleak。 |
 | **[DHCPDetectorGUI](https://github.com/duma520/DHCPDetectorGUI)** | DHCP / 仿冒 DHCP 服务器检测器：在多张网卡上发探测包，列出所有响应者的 IP、网关、DNS 与响应耗时，超时与重试可调、结果存 JSON。怀疑局域网里有第二台路由器私发地址导致上不了网时用它定位。 |
 | **[ONVIFCameraScanner](https://github.com/duma520/ONVIFCameraScanner)** | 网络摄像头全协议扫描器 v6：同时探测 ONVIF、GB28181 与 MJPEG 三类设备，列出 IP、厂商、型号与取流地址，支持 PTZ 云台控制。装监控时批量摸清内网有几台摄像头、分别开在哪个端口用。 |
-| **[telegram-channel-archiver](https://github.com/duma520/telegram-channel-archiver)** | Telegram 频道批量归档工具：先把频道扫成可筛选索引，再按文案 / 关键词 / 体积批量下载（分片断点续传、换线路自动重连、重名加时间戳）；附代理池采集与两级测活、一键切换线路、自适应速度看板。 |
 | **[UPnPMirror](https://github.com/duma520/UPnPMirror)** | DLNA 投屏快速版：自动发现局域网里的电视与盒子，把本地文件或网络流地址直接推过去播放，省掉中间转码与拖拽。只想「把这段视频扔到客厅电视上」时最短的一条路。 |
 | **[UPnPReceiver](https://github.com/duma520/UPnPReceiver)** | DLNA / UPnP 投屏接收端：把电脑变成可被电视和手机投屏的目标设备，内置 HTTP 接收服务器负责接收推送来的媒体并播放。手机想投到电脑屏幕、或临时把电脑当演示屏时用它。 |
 | **[Proxy_Manager_Studio](https://github.com/duma520/Proxy_Manager_Studio)** | 代理节点管理控制台：集中管理订阅与节点，内置 Xray / sing-box / mihomo / Hysteria2 / TUIC 等内核，可切换系统代理与 TUN、批量测延迟与下载测速、跑健康检查与自动切换、管理 Telegram 专用代理；带节点分享二维码、配置导入与日志面板。 |
@@ -136,7 +135,6 @@
 | **[ProcessManager_app](https://github.com/duma520/ProcessManager_app)** | Windows 进程管理工具：查看、管理和控制系统上运行的所有进程。 |
 | **[MD5CalculatorApp](https://github.com/duma520/MD5CalculatorApp)** | 多算法哈希计算工具：MD5/SHA1/SHA256/SHA512，支持文本、单文件、多文件与整目录批量计算。 |
 | **[Cachefly_Enum](https://github.com/duma520/Cachefly_Enum)** | CacheFly 文件枚举检测工具：从 1MB 到 10TB+ 探测 CDN 测试文件的存在性与响应速度。 |
-| **[DeepSeek_Key_Manager](https://github.com/duma520/DeepSeek_Key_Manager)** | DeepSeek API Key 集中管理器：批量登记多个 Key 并逐个查余额，可编辑 .env、自定义列与字段、操作留日志、结果导出。手上一堆 Key 分不清哪个还能用、余额还剩多少时，用它一张表看全。 |
 | **[Multi-process_Keystroke_Emulator](https://github.com/duma520/Multi-process_Keystroke_Emulator)** | 多进程按键模拟器：把进程分到「按 A / 无操作 / 按 D」三列，给指定进程持续发按键或手柄信号（vgamepad 虚拟手柄、usb.core 直发 USB、pynput 键鼠），彼此互不干扰；带多用户登录与配置持久化。 |
 
 ---
@@ -153,13 +151,11 @@
 | **[gen_ai_model_gui](https://github.com/duma520/gen_ai_model_gui)** | AI 模型生成工具：通过简单配置生成基础 CNN 模型并导出 ONNX，降低建模门槛。 |
 | **[real_time_detection_v1](https://github.com/duma520/real_time_detection_v1)** | 实时变化检测系统：实时检测并标记屏幕区域、应用程序窗口或摄像头画面中的动态变化。 |
 | **[real_time_detection_v2](https://github.com/duma520/real_time_detection_v2)** | 智能变化检测系统 V2 重制版：适用于安防监控、游戏录制、UI 测试与运动分析。 |
-| **[GitHub_Release_Monitor](https://github.com/duma520/GitHub_Release_Monitor)** | GitHub Releases 监控程序：自动检查你关注的仓库是否有新版本发布。 |
 | **[vol_connect_workbuddy](https://github.com/duma520/vol_connect_workbuddy)** | 火山软件开发平台（voldev）的 WorkBuddy 多账号中继：把火山 Codex 接到 WorkBuddy，额度用完自动换号、登录过期自动刷新，做 Responses⇄Chat 协议转换，含 25 个上游真实模型与 PySide6 中文控制面板。 |
 | **[AccelerationApp](https://github.com/duma520/AccelerationApp)** | GPU / CPU 加速计算框架：矩阵运算与图像处理可走多个后端（OpenCL、多进程 CPU、SIMD），带任务队列、结果缓存与性能监控面板，在界面里直接对比同一算法在不同后端上的耗时。给自研程序挑加速方案时当基准台用。 |
 | **[AI_Model_Train](https://github.com/duma520/AI_Model_Train)** | 紧凑型深度学习训练台：在图形界面里配置数据与训练参数、一键启动并实时看进度与指标，不用每次去改命令行脚本。给模型做小规模试跑、验证超参方向时用。tkinter 编写，主程序单文件即可运行。 |
 | **[CPUAccelerationDetector](https://github.com/duma520/CPUAccelerationDetector)** | CPU 加速能力检测器：逐项测出这台机器支持哪些指令集（SSE / AVX / NEON / SIMD），以及 numba / Cython / OpenCL 等加速运行时是否可用，结果落 JSON 缓存。给程序选加速路径、判断「为什么这段代码没快起来」时先跑它。 |
 | **[CPU_Accelerator](https://github.com/duma520/CPU_Accelerator)** | CPU 加速计算插件框架 v2.2：以插件形式挂载计算任务，内置 numba JIT 与 diskcache 结果缓存、多进程并行、缓存策略与任务优先级配置。把重计算函数塞进插件就能享受加速与缓存，不必自己重写调度层。 |
-| **[DeepSeek_Balance_Monitor](https://github.com/duma520/DeepSeek_Balance_Monitor)** | DeepSeek 余额监视器：定时查询账户余额，余额变化时弹窗或托盘通知，记录写入 SQLite 并支持导出 CSV；Key 从 .env 读取不外泄。几个项目一起烧额度时，用它盯住哪天会突然没钱。 |
 | **[FaceRecognitionSystem](https://github.com/duma520/FaceRecognitionSystem)** | 人脸数据库编辑器与识别台：维护公开人脸数据集、增删改样本并建索引，支持屏幕框选识别人脸、模型在线下载、代理设置、相似度阈值可调与调试 / 性能双模式。做本地人脸检索、批量整理照片人物时用。 |
 | **[GPU_Accelerator](https://github.com/duma520/GPU_Accelerator)** | GPU 加速插件框架 v1.0.5：按插件加载与卸载计算任务，可选 FP32 / FP16 / TF32 / MIXED 四种精度模式，内置性能测试与显存监控。想在精度与速度之间找平衡、又不想重写调度代码时用它兜底。 |
 
@@ -181,7 +177,6 @@
 | **[ImageManagerApp](https://github.com/duma520/ImageManagerApp)** | 图片管理系统：高效组织、管理和检索图片资源，面向家庭、摄影与设计场景。 |
 | **[ScreenToGIF](https://github.com/duma520/ScreenToGIF)** | 屏幕录制转 GIF 工具：捕获指定屏幕区域，多线程处理帧，支持实时预览与帧编辑。 |
 | **[QRCodeDecoder](https://github.com/duma520/QRCodeDecoder)** | 二维码/条形码解码工具：跨平台图形界面，一键解码各类二维码与条形码。 |
-| **[AV_Wall](https://github.com/duma520/AV_Wall)** | 影音海报墙扫描器：扫描本地或 NAS 上的媒体目录，识别影片与剧集并生成可浏览的海报墙索引，按一级子目录自动分区。片子越存越多、文件名越来越乱时，用它把库重新理成能一眼挑片的样子。 |
 | **[Color_Generator_App](https://github.com/duma520/Color_Generator_App)** | 高级色彩生成器：按色系分类与颜色类型批量生成配色，可指定生成数量，结果一键复制色值或保存成清单。做 UI 配色、挑主题色、需要一次拿到一整组协调颜色时用。PyQt5 编写。 |
 | **[Color_Namer_App_v1](https://github.com/duma520/Color_Namer_App_v1)** | RGB 转中文颜色名：输入 RGB 数值，在颜色库里按 LAB 色彩空间计算距离，给出最接近的中文颜色名与匹配度。写文案、做设计说明、给颜色起名字时，比对着色卡猜要准得多。tkinter 编写，依赖 numpy。 |
 | **[DeMosaic](https://github.com/duma520/DeMosaic)** | AI 去马赛克与图像增强：载入模型时自动下载权重，可按进程选择用 CPU 还是 GPU，把低清、压缩痕迹重、细节糊掉的图片放大修复。批量处理老照片、截图与素材图时用。基于 torch，tkinter 界面。 |
@@ -195,21 +190,17 @@
 
 | 项目 | 一句话价值 |
 |---|---|
-| **[MSU2_MINI_V2](https://github.com/duma520/MSU2_MINI_V2)** | USB 副屏小工具：0.96 寸 USB 直插式小屏的桌面伴侣，12 种显示模式 + 防烧屏保护 + MiniMark 自由编程。 |
 | **[Phone_Number_Manager](https://github.com/duma520/Phone_Number_Manager)** | 电话号码管理系统：自动识别号码归属地与运营商、分析号码详情，支持特殊服务号码查询。 |
 | **[Justice_Epstein_DataSet_DownloaderGUI](https://github.com/duma520/Justice_Epstein_DataSet_DownloaderGUI)** | 美国司法部 Epstein 案件文件批量下载工具：DataSet9~11 的 PDF 一键抓取。 |
 | **[ShakeWindow](https://github.com/duma520/ShakeWindow)** | 窗口抖动效果演示程序：直观演示 Windows 窗口抖动动画的实现效果。 |
 | **[Test_Taskbar_Progress](https://github.com/duma520/Test_Taskbar_Progress)** | Windows 任务栏进度条测试程序：演示在任务栏直接显示操作进度的效果。 |
-| **[DeepSeekFishPet](https://github.com/duma520/DeepSeekFishPet)** | DeepSeek 肥鱼娘桌宠：一只住在 Windows 桌面上的小鲸鱼拟人少女。 |
 | **[Readme](https://github.com/duma520/Readme)** | 个人杂记与资料汇总仓库：把有用的东西集中起来，方便自己查阅〔本地未找到同名目录〕。 |
 | **[Auto_Adjust_Thread](https://github.com/duma520/Auto_Adjust_Thread)** | 窗口画面色彩自动还原：捕获指定窗口画面后按 RGB 平衡、亮度、对比度、饱和度自动拉回真实色彩，调好的参数可存成预设（SQLite）。截图偏色、录屏发灰、不同机器画面不一致时用它统一。 |
-| **[ICCardAnalyzerApp](https://github.com/duma520/ICCardAnalyzerApp)** | IC 卡数据分析系统：读入 IC 卡 dump 文件，做格式校验与特征提取（信息熵、滚动码预测、密钥结构分析），把扇区与密钥整理成可读报告并导出 HTML。分析门禁卡、公交卡这类 M1 卡的数据结构时用。 |
 | **[NFCScanner](https://github.com/duma520/NFCScanner)** | NTAG 读写管理器 v4.0：对 NTAG216 标签做读取、写入、格式化与加密（Fernet），支持 CSV 批量导入导出与串口设备热刷新。批量制作 NFC 标签、给标签内容加一层加密保护时用。PyQt5 编写。 |
 | **[PAC_Studio](https://github.com/duma520/PAC_Studio)** | PAC 分流工作室：生成、编译、应用与一键还原 PAC 代理自动配置脚本，支持 `--apply-pac --silent` 静默应用与 `--restore` 回滚。要按域名清单做代理分流、又不想手动改系统设置时用它。 |
 | **[Process_Selection_Dialog](https://github.com/duma520/Process_Selection_Dialog)** | 进程画面轨迹记录器 v3.11：框选捕获区域、同时盯多个进程的画面，把目标移动轨迹记下来并做轨迹分析、热力图、速度统计与路径预测（scipy / sklearn）。做操作路径复盘、自动化取点、界面行为研究时用。 |
 | **[RGB_Generator_App](https://github.com/duma520/RGB_Generator_App)** | 多色彩空间数值生成器 v3.0：在 RGB / HSL / HSV / CMYK / YUV / Lab / HEX 之间互相换算并批量生成数值，结果可导出 CSV。做调色、写样式变量、给程序批量造测试颜色时用。tkinter 编写。 |
 | **[M3U_Live_Editor](https://github.com/duma520/M3U_Live_Editor)** | M3U 直播源编辑器：台标自动匹配、批量增删改、两份列表按编号并排对比，可一键测速筛掉失效频道、扫描频道 ID；内置播放内核与流中继，改完当场预览。整理 IPTV 源、维护自家直播清单时用。PySide6 编写。 |
-| **[MapLocator](https://github.com/duma520/MapLocator)** | 地址定位与街景查看器：输入地址或坐标，在国内外多个地图服务之间切换定位，直接调出街景；带搜索历史与数据库备份恢复。核对门店地址、确认某个位置到底长什么样时用。PySide6 编写。 |
 | **[Visit_Website](https://github.com/duma520/Visit_Website)** | 命令行批量访问器：从文本读入 URL 列表与代理列表，多线程轮换 UA 与代理逐个访问，可用代理自动回写文件、日志可查。压测自己的站点、验证访问日志与统计是否正常时用。 |
 | **[GUI_TEST](https://github.com/duma520/GUI_TEST)** | 智能检测系统测试套件：把加速后端（CPU / CUDA）、图像算法（原始差分 / 高斯模糊）、帧处理器（单线程 / 多线程）三大模块的 18 个用例做成界面，点一下逐项跑完并显示状态与耗时。改完底层算法先跑它，确认没把别的路径跑坏。 |
 | **[XMLPrekit](https://github.com/duma520/XMLPrekit)** | XML 数据编辑与预处理工具：表格化逐行编辑 XML 节点，可按模板批量添加条目、CSV 双向导入导出、条件筛选；多用户与一键备份恢复。手工改几百条 XML、又怕改坏结构时用它。PySide6 编写。 |
