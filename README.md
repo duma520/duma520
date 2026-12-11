@@ -190,6 +190,7 @@
 
 | 项目 | 一句话价值 |
 |---|---|
+| **[MSU2_MINI_V2](https://github.com/duma520/MSU2_MINI_V2)** | USB 副屏小工具：0.96 寸 USB 直插式小屏的桌面伴侣，12 种显示模式 + 防烧屏保护 + MiniMark 自由编程。 |
 | **[Phone_Number_Manager](https://github.com/duma520/Phone_Number_Manager)** | 电话号码管理系统：自动识别号码归属地与运营商、分析号码详情，支持特殊服务号码查询。 |
 | **[Justice_Epstein_DataSet_DownloaderGUI](https://github.com/duma520/Justice_Epstein_DataSet_DownloaderGUI)** | 美国司法部 Epstein 案件文件批量下载工具：DataSet9~11 的 PDF 一键抓取。 |
 | **[ShakeWindow](https://github.com/duma520/ShakeWindow)** | 窗口抖动效果演示程序：直观演示 Windows 窗口抖动动画的实现效果。 |
